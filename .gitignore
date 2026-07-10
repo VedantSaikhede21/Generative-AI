@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+.env/
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+node_modules/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python environment files
+*.env
+*.venv
+.env/
+.venv/
+
+# Package distribution
+build/
+dist/
+*.egg-info/
+
+# Cache files
+*.pyc
+.cache/
+
+# UV lock files and package manager files
+uv.lock
+*.lock
+poetry.lock
+Pipfile.lock
+
+# Requirements files (if auto-generated)
+requirements.txt
+
+# Large binary or compiled files
+*.whl
+*.exe
+*.dll
+*.so
+*.dylib
